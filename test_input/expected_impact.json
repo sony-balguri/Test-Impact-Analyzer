@@ -1,0 +1,12 @@
+{
+  "description": "Ground truth for old_dom.html -> new_dom.html",
+  "changes_made": [
+    "Submit button: id submit -> login-btn, text Submit -> Log In, moved after Cancel",
+    "Password: maxlength=20 added",
+    "New Show password toggle",
+    "New Remember me checkbox",
+    "Register link removed"
+  ],
+  "expected_changed_elements": ["login-btn", "maxlength", "toggle-password", "remember-me", "register-link"],
+  "expected_impacted_tests": ["TC-001", "TC-002", "TC-003", "TC-004", "TC-005", "TC-007", "TC-012"]
+}

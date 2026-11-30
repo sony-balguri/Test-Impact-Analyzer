@@ -1,0 +1,12 @@
+python-dotenv==1.2.1
+groq==1.0.0
+fastapi==0.115.0
+uvicorn==0.30.6
+pydantic==2.12.5
+python-multipart==0.0.9
+beautifulsoup4>=4.12
+lxml>=5.0
+pandas>=2.0
+openpyxl>=3.1
+# optional: capture DOM from a URL (python -m playwright install chromium)
+playwright>=1.44
